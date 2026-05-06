@@ -119,18 +119,18 @@ class Program
         garasi.TambahKendaraan(perahu);
 
         // d. Tampilkan semua data
-        Console.WriteLine("=== DAFTAR KENDARAAN ===");
+        Console.WriteLine("DAFTAR KENDARAAN");
         garasi.DaftarKendaraan();
 
         // e. Polymorphism
-        Console.WriteLine("=== POLYMORPHISM ===");
+        Console.WriteLine("POLYMORPHISM");
         Kendaraan k = new Motor();
         k.nama = "Motor Ninja";
         k.kecepatan = 150;
         k.Bergerak();
 
         // f. Method khusus
-        Console.WriteLine("=== METHOD KHUSUS ===");
+        Console.WriteLine("METHOD KHUSUS");
         mobil.Klakson();
         motor.GasPol();
         kapal.Berlayar();
